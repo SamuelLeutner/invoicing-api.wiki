@@ -8,20 +8,20 @@ This project was part of my IDP (Individual Development Process) back-end. In th
 
 - Authentication
 
-Implementing an authentication system to ensure API security.
+    Implementing an authentication system to ensure API security.
 
 - Docker
 
-To encapsulate and distribute the application, ensuring consistency and portability across different environments.
+    To encapsulate and distribute the application, ensuring consistency and portability across different environments.
 
 - MongoDB
 
-Integrating MongoDB as the main database to store billing system-related information.
+    Integrating MongoDB as the main database to store billing system-related information.
 
 - Unit Testing
 
-Developing and executing tests to verify the individual units of code for accuracy and functionality, ensuring robustness and reliability of the application.
+    Developing and executing tests to verify the individual units of code for accuracy and functionality, ensuring robustness and reliability of the application.
 
 - Password Recovery
 
-Implementing a password recovery system via email.
+    Implementing a password recovery system via email.
