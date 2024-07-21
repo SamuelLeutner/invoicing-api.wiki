@@ -1,7 +1,7 @@
 # INVOICING API
 
 ## Description
-This project was part of my IDP (Individual Development Process) back-end. In this project, I sought the practical and integrated application of several essential technologies for the NODE.js development environment. The goal is to create a billing system API using Node.js, Express, and MongoDB, all encapsulated in a Docker container and with tests.
+This project, I sought the practical and integrated application of several essential technologies for the NODE.js development environment. The goal is to create a billing system API using Node.js, Express, and MongoDB, all encapsulated in a Docker container and with tests.
 
 ## Requirements
 
